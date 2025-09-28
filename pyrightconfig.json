@@ -1,0 +1,8 @@
+// filepath: /Users/sarangsawant/workspace/investment_research_agent/pyrightconfig.json
+{
+    "venvPath": ".",
+    "venv": "venv",
+    "extraPaths": [
+        "."
+    ]
+}
